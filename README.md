@@ -20,4 +20,4 @@ This project helped me practice:
 - formatted output
 
 ## File
-- `gpacalculator.py` — main Python program
+- `Academic Standing Calculator.py` — main Python program
